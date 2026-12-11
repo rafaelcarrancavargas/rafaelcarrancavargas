@@ -1,16 +1,14 @@
-## Hi there 👋
+Hi, I'm Rafael. I'm a software engineer in Brooklyn.
 
-<!--
-**rafaelcarrancavargas/rafaelcarrancavargas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+At AstraNav I lead a web product for managing indoor-positioning sites.
+I also work on the positioning engine, the iOS test app, and release tooling.
 
-Here are some ideas to get you started:
+On my own time I build sports apps:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Brasileirão Fantasy**: fantasy football for the Brazilian league, live on
+  the App Store. [br-fantasy.com](https://br-fantasy.com)
+- **Footy**: the league tracker my Sunday team uses for fixtures, RSVPs, and
+  lineups. [Live site](https://footy-production.up.railway.app) ·
+  [Code](https://github.com/rafaelcarrancavargas/PinkTeam)
+
+I speak English, Spanish, and Portuguese.
